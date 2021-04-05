@@ -2,7 +2,7 @@
 
 The MobileMode plugin try to make it easier to use Liferea on a mobile phone:
 
-Features:
+## Features:
   * The Liferea is set to a psuedo-single view mode. Only one of the 3 views (feedlist/itemlist/item) are shown at a time.
 
   * Using **swipe action** to switch among the 3 views:
