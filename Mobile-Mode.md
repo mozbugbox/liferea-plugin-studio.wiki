@@ -23,3 +23,15 @@ The MobileMode plugin try to make it easier to use Liferea on a mobile phone:
   * Move the `MenuBar` to the `StatusBar` as a dropdown menu.
 
   * The `unread` label at the end of the `StatusBar` can be clicked to goto next unread item. This feature is builtin to the Liferea.
+
+## Actions
+There are a few actions introduced by the Mobile Mode plugin. The actions can be bind to shortcut keys for easy access.
+
+|Action                        | Description 
+|------------------------------|-------------
+|mobile-mode-show-feed-list    | Show the FeedList
+|mobile-mode-show-item-list    | Show the ItemList
+|mobile-mode-show-item         | Show the Item View
+|mobile-mode-show-left         | Show the view left to the current view
+|mobile-mode-show-right        | Show the view right to the current view
+
